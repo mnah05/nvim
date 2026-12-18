@@ -1,4 +1,11 @@
 return {
+	{
+		"JetBrains/intellij-lsp.nvim",
+		dependencies = { "mfussenegger/nvim-dap" },
+		opts = {
+			accept_eula = true, -- Read EULA.txt in the downloaded bundle first.
+		},
+	},
 	-- Must load eagerly (not on `cmd = "Mason"`): Mason.setup() is what prepends
 	-- Mason's bin/ to $PATH, and the nvim-lspconfig spec below gates on
 	-- vim.fn.executable() at BufReadPre time. Lazy-loading Mason on the command
